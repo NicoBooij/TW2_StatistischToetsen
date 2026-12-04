@@ -5,69 +5,72 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TW2_ST Statistische Toetsen – gesproken uitleg</title>
 <style>
-  :root { --blauw: #0065B1; --groen: #5ABF92; --tekst: #1d2430; --grijs: #5b6473; --rand: #dde3ea; }
+  :root { --tekst: #1f2328; --zacht: #59616b; --rand: #d0d4d9; --accent: #D55E00; }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color: var(--tekst); background: #f6f8fa; line-height: 1.5; }
-  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 60px; }
-  h1 { color: var(--blauw); font-size: 1.7rem; margin: 0 0 4px; }
-  .streep { width: 56px; height: 4px; background: var(--groen); border-radius: 2px; margin: 10px 0 18px; }
-  .intro { color: var(--grijs); margin: 0 0 28px; }
-  ul.weken { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
-  ul.weken li { background: #fff; border: 1px solid var(--rand); border-left: 5px solid var(--blauw); border-radius: 8px; }
-  ul.weken li:hover, ul.weken li:focus-within { border-left-color: var(--groen); box-shadow: 0 2px 8px rgba(0,0,0,.07); }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--tekst); background: #f6f7f8; line-height: 1.5; }
+  main { max-width: 760px; margin: 0 auto; padding: 36px 18px 60px; }
+  h1 { font-size: 1.6rem; margin: 0 0 12px; }
+  .intro { color: var(--zacht); margin: 0 0 26px; }
+  a { color: var(--tekst); }
+  ul.weken { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  ul.weken li { background: #fff; border: 1px solid var(--rand); border-radius: 6px; }
+  ul.weken li:hover, ul.weken li:focus-within { border-color: var(--tekst); }
   ul.weken a.speler { display: block; padding: 14px 18px 4px; text-decoration: none; color: inherit; }
-  .wk { font-weight: 600; color: var(--blauw); }
-  .onderwerp { display: block; color: var(--grijs); font-size: .95rem; }
+  .wk { font-weight: 600; }
+  .onderwerp { display: block; color: var(--zacht); font-size: .95rem; }
   .pdf { display: block; padding: 0 18px 12px; font-size: .85rem; }
-  .pdf a { color: var(--grijs); }
-  h2 { font-size: 1.1rem; margin: 36px 0 8px; color: var(--blauw); }
+  .pdf a { color: var(--zacht); }
+  h2 { font-size: 1.1rem; margin: 34px 0 8px; }
   ul.tips { padding-left: 20px; margin: 0; }
-  footer { margin-top: 40px; font-size: .85rem; color: var(--grijs); border-top: 1px solid var(--rand); padding-top: 12px; }
+  ul.tips li { margin-bottom: 4px; }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--zacht); border-top: 1px solid var(--rand); padding-top: 12px; }
+  @media (max-width: 480px) { main { padding: 22px 12px 40px; } h1 { font-size: 1.3rem; } ul.weken a.speler { padding: 12px 14px 4px; } .pdf { padding: 0 14px 10px; } }
 </style>
 </head>
 <body>
 <main>
   <h1>Statistische Toetsen (TW2_ST) – gesproken uitleg</h1>
-  <div class="streep"></div>
   <p class="intro">De dia's van de colleges met gesproken uitleg erbij. Je kunt pauzeren, terugspoelen en bij elke dia een
      vraag stellen aan een AI-assistent. Bij de opgaven stopt de uitleg zodat je het eerst zelf probeert.
      Het lesdocument met alle theorie en opgaven: <a href="TW2_ST_Lessen_261203.pdf">TW2_ST_Lessen (PDF)</a>.
      Het formuleblad: <a href="TW2_ST_Formuleblad_261109.pdf">TW2_ST_Formuleblad (PDF)</a>.</p>
 
   <ul class="weken">
-    <li><a class="speler" href="TW2_ST_Gesproken_Week1_261203.html"><span class="wk">Week 1</span>
+    <li><a class="speler" href="TW2_ST_Gesproken_Week1_261204.html"><span class="wk">Week 1</span>
         <span class="onderwerp">Variantie schatten, de χ²-verdeling en de toets voor één variantie</span></a>
-        <span class="pdf"><a href="TW2_ST_Presentatie_Week1_261109.pdf">dia's als PDF</a></span></li>
-    <li><a class="speler" href="TW2_ST_Gesproken_Week2_261203.html"><span class="wk">Week 2</span>
+        <span class="pdf"><a href="TW2_ST_Presentatie_Week1_261204.pdf">dia's als PDF</a></span></li>
+    <li><a class="speler" href="TW2_ST_Gesproken_Week2_261204.html"><span class="wk">Week 2</span>
         <span class="onderwerp">Aanpassingstoetsen: de χ²-toets voor passing en de toets van Kolmogorov-Smirnov</span></a>
-        <span class="pdf"><a href="TW2_ST_Presentatie_Week2_261113.pdf">dia's als PDF</a></span></li>
-    <li><a class="speler" href="TW2_ST_Gesproken_Week3_261203.html"><span class="wk">Week 3</span>
+        <span class="pdf"><a href="TW2_ST_Presentatie_Week2_261204.pdf">dia's als PDF</a></span></li>
+    <li><a class="speler" href="TW2_ST_Gesproken_Week3_261204.html"><span class="wk">Week 3</span>
         <span class="onderwerp">Kruistabellen (χ²-toets, Fisher) en het verschil van twee gemiddelden</span></a>
-        <span class="pdf"><a href="TW2_ST_Presentatie_Week3_261118.pdf">dia's als PDF</a></span></li>
-    <li><a class="speler" href="TW2_ST_Gesproken_Week4_261203.html"><span class="wk">Week 4</span>
+        <span class="pdf"><a href="TW2_ST_Presentatie_Week3_261204.pdf">dia's als PDF</a></span></li>
+    <li><a class="speler" href="TW2_ST_Gesproken_Week4_261204.html"><span class="wk">Week 4</span>
         <span class="onderwerp">Verschiltoetsen met de t-verdeling, de gepaarde t-toets en de F-toets</span></a>
-        <span class="pdf"><a href="TW2_ST_Presentatie_Week4_261118.pdf">dia's als PDF</a></span></li>
-    <li><a class="speler" href="TW2_ST_Gesproken_Week5_261203.html"><span class="wk">Week 5</span>
+        <span class="pdf"><a href="TW2_ST_Presentatie_Week4_261204.pdf">dia's als PDF</a></span></li>
+    <li><a class="speler" href="TW2_ST_Gesproken_Week5_261204.html"><span class="wk">Week 5</span>
         <span class="onderwerp">De tekentoets en verschillen tussen fracties</span></a>
-        <span class="pdf"><a href="TW2_ST_Presentatie_Week5_261118.pdf">dia's als PDF</a></span></li>
-    <li><a class="speler" href="TW2_ST_Gesproken_Week6_261203.html"><span class="wk">Week 6</span>
+        <span class="pdf"><a href="TW2_ST_Presentatie_Week5_261204.pdf">dia's als PDF</a></span></li>
+    <li><a class="speler" href="TW2_ST_Gesproken_Week6_261204.html"><span class="wk">Week 6</span>
         <span class="onderwerp">Toetsen op rangnummers: rangtekentoets, Mann-Whitney en Kruskal-Wallis</span></a>
-        <span class="pdf"><a href="TW2_ST_Presentatie_Week6_261118.pdf">dia's als PDF</a></span></li>
-    <li><a class="speler" href="TW2_ST_Gesproken_Week7_261203.html"><span class="wk">Week 7</span>
+        <span class="pdf"><a href="TW2_ST_Presentatie_Week6_261204.pdf">dia's als PDF</a></span></li>
+    <li><a class="speler" href="TW2_ST_Gesproken_Week7_261204.html"><span class="wk">Week 7</span>
         <span class="onderwerp">De toets van Friedman, Pearson en Spearman, en: welke toets kies ik?</span></a>
-        <span class="pdf"><a href="TW2_ST_Presentatie_Week7_261118.pdf">dia's als PDF</a></span></li>
+        <span class="pdf"><a href="TW2_ST_Presentatie_Week7_261204.pdf">dia's als PDF</a></span></li>
   </ul>
 
   <h2>Tips</h2>
   <ul class="tips">
     <li>Gebruik bij voorkeur <b>Microsoft Edge</b>: die heeft de natuurlijkste Nederlandse stemmen. Chrome werkt ook.</li>
-    <li>Spatie = afspelen/pauzeren, pijltjes = stap terug/verder. Snelheid, stem en ondertitels stel je in onder de dia.</li>
+    <li>Op je telefoon: tik op de dia om te pauzeren, veeg voor de volgende of vorige stap. Draai je telefoon en tik op
+        <b>volledig scherm</b> (de knop met de vier hoekjes) voor een grote dia.</li>
+    <li>Op een computer: spatie = afspelen/pauzeren, pijltjes = stap terug/verder, f = volledig scherm. Snelheid, stem en ondertitels stel je in onder de dia.</li>
     <li>De speler onthoudt bij welke dia je was.</li>
     <li>De AI-knop kopieert een vraag over de dia naar je klembord. Plak die in de chat als hij niet vanzelf verschijnt.
         Gebruik AI als oefenmaatje: vraag om een hint of laat je overhoren.</li>
   </ul>
 
-  <footer>NHL Stenden – Toegepaste Wiskunde – Academie Technology &amp; Design</footer>
+  <footer>Lesmateriaal van Nico Booij, vrij te gebruiken onder <a href="https://creativecommons.org/licenses/by/4.0/deed.nl">CC BY 4.0</a>.</footer>
 </main>
 </body>
 </html>
